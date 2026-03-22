@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>QuickFit</title>
+
+<style>
+
+/* Smooth Scroll */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* Navbar */
+.navbar {
+    background: #023e8a;
+    padding: 15px;
+    text-align: center;
+    position: sticky;
+    top: 0;
+}
+
+.navbar a {
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    text-decoration: underline;
+}
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(to right, #0077b6, #00b4d8);
+    color: white;
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.hero button {
+    padding: 12px 25px;
+    border: none;
+    background: white;
+    color: #0077b6;
+    font-size: 16px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.hero button:hover {
+    background: #caf0f8;
+}
+
+/* Features */
+.features {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.feature-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.feature-box {
+    background: #f0f8ff;
+    margin: 15px;
+    padding: 25px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.feature-box:hover {
+    transform: scale(1.05);
+}
+
+/* Contact */
+.contact {
+    background: #e6f7ff;
+    padding: 40px;
+    text-align: center;
+}
+
+/* Footer */
+.footer {
+    background: #023e8a;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    <a href="#home">Home</a>
+    <a href="#features">Features</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<!-- Hero -->
+<div class="hero" id="home">
+    <h1>QuickFit 💪</h1>
+    <p>Your Personal Fitness App</p>
+    <button onclick="showAlert()">Start Free Trial</button>
+</div>
+
+<!-- Features -->
+<div class="features" id="features">
+    <h2>Our Features</h2>
+
+    <div class="feature-container">
+        <div class="feature-box">
+            <h3>🏠 Home Workouts</h3>
+            <p>Exercise anytime, anywhere.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>📊 Progress Tracking</h3>
+            <p>Monitor your fitness journey.</p>
+        </div>
+
+        <div class="feature-box">
+            <h3>⏱ Quick Sessions</h3>
+            <p>15-minute effective workouts.</p>
+        </div>
+    </div>
+</div>
+
+<!-- Contact -->
+<div class="contact" id="contact">
+    <h2>Contact Us</h2>
+    <p>Email: <a href="mailto:quickfit@gmail.com">quickfit@gmail.com</a></p>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    <p>© 2026 QuickFit | All Rights Reserved</p>
+</div>
+
+<!-- JavaScript -->
+<script>
+function showAlert() {
+    alert("Welcome to QuickFit! 🚀");
+}
+</script>
+
+</body>
+</html>
